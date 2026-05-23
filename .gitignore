@@ -1,0 +1,29 @@
+## .NET
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+.vs/
+[Dd]ebug/
+[Rr]elease/
+[Bb]in/
+[Oo]bj/
+*.log
+project.lock.json
+project.fragment.lock.json
+artifacts/
+**/Properties/launchSettings.json
+
+## Docker
+.dockerignore
+
+## IDE
+.idea/
+*.DotSettings.user
+.vscode/
+
+## Environment
+*.env
+appsettings.*.json
+!appsettings.json
+!appsettings.Development.json
